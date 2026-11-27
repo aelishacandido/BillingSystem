@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="BillingSystem/BillingSystem.csproj" />
+  <Project Path="BillingSystemAPI/BillingSystemAPI/BillingSystemAPI.csproj" />
+  <Project Path="BillingSystemMobile/BillingSystemMobile.csproj" />
 </Solution>
