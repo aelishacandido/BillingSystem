@@ -1,14 +1,21 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<Shell
-    x:Class="BillingSystemMobile.AppShell"
-    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:BillingSystemMobile"
-    Title="BillingSystemMobile">
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui" 
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+       xmlns:local="clr-namespace:BillingSystemMobile" 
+       x:Class="BillingSystemMobile.AppShell" 
+       Shell.NavBarIsVisible="False" 
+       Shell.FlyoutBehavior="Disabled">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <!-- LoginPage is the first page shown when the app starts -->
+    <ShellContent 
+        Title="Login" 
+        Route="LoginPage" 
+        ContentTemplate="{DataTemplate local:LoginPage}" />
 
-</Shell>
+    <!-- MainPage is registered so //MainPage navigation works -->
+    <ShellContent 
+        Title="Billing Entry" 
+        Route="MainPage" 
+        ContentTemplate="{DataTemplate local:MainPage}" />
+
+</Shell> 
